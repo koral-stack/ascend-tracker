@@ -41,3 +41,6 @@ Run `python -m http.server 8000` inside this directory, open `http://localhost:8
 ## Health / scope
 
 This app is a tracker, not a medical assessment. The full workout library is not a mandatory weekly workload. Do not automatically add high-impact drills or increase total sessions; appropriate sports-medical clearance and adequate energy availability are important before significant workload increases. Keep full rest days and follow physiotherapy guidance. The around-the-world exercise variant was not specified; use Swap or notes rather than assuming a variant. Suggested alternatives: DB Lateral Step-Up → front-foot elevated reverse lunge / single-leg press; acceleration → controlled marches or sled push; overhead slam → controlled landmine rotation if suitable. No weighted shadowboxing. Progression is advisory. No automatic NRC import or scheduled push reminders in this release.
+
+## Version 2.2 update
+See UPDATE-2.2.txt for installation, compatibility and known limitations. Earlier sections describe the original 2.1 baseline.

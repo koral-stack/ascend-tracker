@@ -1,0 +1,7 @@
+ASCEND 2.2 — UPDATE
+1. On Android: More > Data & backup > Export JSON backup. Save privately.
+2. On laptop: unzip the update. Open the existing ascend-tracker GitHub repository, main branch. Upload the contents of ascend-pwa into the repository root, replacing files with the same names. Do not upload personal backups. Commit changes.
+3. Wait until GitHub Pages deployment has succeeded, then open the existing app online. Close and reopen once if the old version remains. Do not clear browser data or uninstall. Header should show 2.2.
+4. Check baseline, history and skills. Test offline on your device. Restore backup only if data are missing, as restore replaces all local data.
+Same storage key ascend.v1, schema 1 with additive planner and skillLogs fields. Original plan.js unchanged. No cloud sync. Community details are free text, not structured strength sets. Weekly planner is manually editable, not automatic AI adaptation. Skill roadmap does not enforce dependencies. Season date is configurable; calendar week remains Monday–Sunday. Snapshot includes recent records with stable IDs, not complete history; JSON backup retains complete local records. Duplicate protection detects identical community title/date/duration and same-date recovery check-ins, not every possible duplicate. No private athlete records included.
+Tests: node tests.cjs (mocked DOM). Real browser tests blocked by environment policy; Android update and offline cache migration require verification. 
