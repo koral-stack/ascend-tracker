@@ -1,0 +1,13 @@
+ASCEND 2.2.1 — POLISH & BUGFIX
+
+1. On Android: More > Export JSON backup. Keep the file private.
+2. On laptop: upload the contents of this folder to the existing repository root and commit to main. Do not upload personal backups. No new repository needed.
+3. Check GitHub Pages deployment and reload the app online. Do not clear storage or uninstall. Verify header 2.2.1.
+4. Check Progress > Strength. Identical L-Sit Hold / L-Sit references merge on first load. Conflicting references are retained separately. Combined regular/uneven push-up references are split when recognizable. References can be edited/deleted; the migration will not re-create them on every reload.
+5. Missing personal reference values must be entered locally via Add / update reference; the public package does not insert them. No historical session or recovery data is created automatically.
+6. Season weeks default to Monday–Sunday, with week 1 containing the saved season start date. Change this in More > Season & targets if needed. The stored start date is preserved.
+7. Today: Community log, daily check-in, NRC and library quick actions. Weekly planner arrows navigate calendar weeks; save before switching. Completed activities are marked separately. No saved past plan is shown as Not planned. Community sessions can be edited/deleted in Training history. Free-text stations are not comparable strength sets.
+8. Check reduced volume and optional impact in the workout preview; the visible queue updates to match actual session options. The original plan.js is unchanged.
+9. Verify coach snapshot, offline reload, local persistence, and backup restore only if needed. No automatic AI/cloud connection; no guaranteed locked-screen alerts.
+
+Verification: node --check app.js; node tests.cjs passed (mocked DOM regression tests). Chromium browser navigation blocked by the test environment administrator; real Android/Chrome and offline regression remain unverified. Keep the backup until real-device checks are complete.

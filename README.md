@@ -1,3 +1,7 @@
+# ASCEND 2.2.1 — Polish & Bugfix
+
+See UPDATE-2.2.1.txt for this release, migration, and testing limitations. The masterplan remains HYBRID // ASCEND 2.1.
+
 # ASCEND // Hybrid Athlete 2.1
 
 A dependency-free, English, mobile-first Progressive Web App (PWA). The Performance Dark interface contains all seven ASCEND 2.1 workouts, RESTORE A/B/C, HOME CORE, manual NRC run logs and the full calisthenics roadmap. No account, external scripts, ads, AI API or paid backend required.
