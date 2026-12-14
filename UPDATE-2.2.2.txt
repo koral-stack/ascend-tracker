@@ -1,0 +1,4 @@
+ASCEND 2.2.2 — Navigation Update
+Back gestures use browser history for main tabs, previews, history, skills, forms and workout finish screens. Main tabs return to Today; nested screens return to their previous screen. At Today, Android controls exit behavior. Active workout logs and timer are independent of navigation. Unsaved form edits can be lost when leaving a screen.
+Install: export JSON backup on the phone first. Upload the contents of this folder to the existing GitHub Pages repository root (main branch), commit, verify Pages deployment, then refresh the existing app online. Do not clear browser data or uninstall. Check the version and test Android back gestures and offline mode. Keep private backups off GitHub.
+Tests: node tests.cjs (simulated DOM and browser history, not real Android). Existing storage key, schema, manifest and plan unchanged.
