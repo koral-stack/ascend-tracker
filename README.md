@@ -48,6 +48,3 @@ This app is a tracker, not a medical assessment. The full workout library is not
 
 ## Version 2.2 update
 See UPDATE-2.2.txt for installation, compatibility and known limitations. Earlier sections describe the original 2.1 baseline.
-
-## 2.2.2 Navigation update
-Android back navigation uses browser history. See UPDATE-2.2.2.txt.
